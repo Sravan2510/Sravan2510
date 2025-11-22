@@ -2,7 +2,7 @@
 
 ### A passionate Java developer
 
-- 🔭 I'm currently working on **Advanced Java in DSA**
+- 🔭 I'm currently working on **Advanced Java using DSA**
 
 - 🌱 I'm currently learning **MERN stack**
 
