@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sravan Kumar
 
-### A passionate Python developer
+### A passionate Java developer
 
 - 🔭 I'm currently working on **Advanced Java in DSA**
 
